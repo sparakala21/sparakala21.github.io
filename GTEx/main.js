@@ -329,9 +329,9 @@ function renderDetail(node) {
   const n = node.data();
 
   const exprSummary = arr => {
-    if (!arr?.length) return '—';
+    if (!arr?.length) return '-';
     const vals = arr.filter(v => v != null);
-    if (!vals.length) return '—';
+    if (!vals.length) return '-';
     const avg = vals.reduce((a, b) => a + b, 0) / vals.length;
     return `avg ${avg.toFixed(2)} · min ${Math.min(...vals).toFixed(2)} · max ${Math.max(...vals).toFixed(2)}`;
   };
@@ -344,7 +344,7 @@ function renderDetail(node) {
       .map(({ name, val }) => `
         <div class="expr-row">
           <span>${name}</span>
-          <strong>${val != null ? val.toFixed(2) : '—'}</strong>
+          <strong>${val != null ? val.toFixed(2) : '-'}</strong>
         </div>`).join('');
   };
 
@@ -360,7 +360,7 @@ function renderDetail(node) {
   setDetail(`
     ${n.is_clique ? `<div class="clique-badge">${n.clique_type || 'CLIQUE'} · ${n.member_count ?? '?'} members</div>` : ''}
     <div class="kv"><span>id</span><span class="val mono">${n.id.slice(0, 20)}</span></div>
-    <div class="kv"><span>label</span><span class="val">${(n.label || '—').slice(0, 18)}</span></div>
+    <div class="kv"><span>label</span><span class="val">${(n.label || '-').slice(0, 18)}</span></div>
     <div class="kv"><span>degree</span><span class="val">${node.degree()}</span></div>
     <div class="kv"><span>expr</span><span class="val small">${exprSummary(n.expression)}</span></div>
     <div class="section-head">Disease associations</div>
