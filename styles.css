@@ -27,6 +27,23 @@ h1 {
     margin-top: 4px;
 }
 
+.location {
+    margin-top: 2px;
+    font-size: 0.9rem;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.contact a {
+    color: #00e;
+}
+
 section { margin-bottom: 32px; }
 
 .section-label {
