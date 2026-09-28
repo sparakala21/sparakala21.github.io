@@ -78,19 +78,19 @@ function apiToElements(data) {
 // ── API ───────────────────────────────────────────────────────────────────────
 async function fetchTop() {
   const r = await fetch(`${API}/graph/top`);
-  if (!r.ok) throw new Error(`/graph/top → ${r.status}`);
+  if (!r.ok) throw new Error(`/graph/top -> ${r.status}`);
   return r.json();
 }
 
 async function fetchExpand(id) {
   const r = await fetch(`${API}/graph/expand/${encodeURIComponent(id)}`);
-  if (!r.ok) throw new Error(`/graph/expand → ${r.status}`);
+  if (!r.ok) throw new Error(`/graph/expand -> ${r.status}`);
   return r.json();
 }
 
 async function fetchParent(id) {
   const r = await fetch(`${API}/graph/parent/${encodeURIComponent(id)}`);
-  if (!r.ok) throw new Error(`/graph/parent → ${r.status}`);
+  if (!r.ok) throw new Error(`/graph/parent -> ${r.status}`);
   return r.json();
 }
 
