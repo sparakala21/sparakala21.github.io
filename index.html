@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sravan Parakala - Data Science &amp; Analytics</title>
-  <meta name="description" content="Portfolio of Sravan Parakala - Software engineer and data scientist. Work at Promptly Technologies, RPI research, Merck MLOps, and projects in bioinformatics, network analysis, and open source." />
+  <title>Sravan Parakala - Software Engineer · Product &amp; Deployment</title>
+  <meta name="description" content="Sravan Parakala - software engineer who ships backend and infrastructure for expert users, and stays with customers through demos, pilots, and deployment. Promptly Technologies, Merck deploy automation, AWS delivery." />
   <link rel="canonical" href="https://sparakala21.github.io/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Sravan Parakala - Data Science &amp; Analytics" />
-  <meta property="og:description" content="Portfolio of Sravan Parakala - Software engineer and data scientist. Work at Promptly Technologies, RPI research, Merck MLOps, and projects in bioinformatics, network analysis, and open source." />
+  <meta property="og:title" content="Sravan Parakala - Software Engineer · Product &amp; Deployment" />
+  <meta property="og:description" content="Sravan Parakala - software engineer who ships backend and infrastructure for expert users, and stays with customers through demos, pilots, and deployment. Promptly Technologies, Merck deploy automation, AWS delivery." />
   <meta property="og:url" content="https://sparakala21.github.io/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Sravan Parakala - Data Science &amp; Analytics" />
-  <meta name="twitter:description" content="Portfolio of Sravan Parakala - Software engineer and data scientist. Work at Promptly Technologies, RPI research, Merck MLOps, and projects in bioinformatics, network analysis, and open source." />
+  <meta name="twitter:title" content="Sravan Parakala - Software Engineer · Product &amp; Deployment" />
+  <meta name="twitter:description" content="Sravan Parakala - software engineer who ships backend and infrastructure for expert users, and stays with customers through demos, pilots, and deployment. Promptly Technologies, Merck deploy automation, AWS delivery." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -20,7 +20,7 @@
 
   <header>
     <h1>Sravan Parakala</h1>
-    <p class="tagline">Master's in IT with a focus on Data Science &amp; Analytics @ RPI</p>
+    <p class="tagline">Software engineer who ships backend + infra for expert-user products, and stays in the room with customers through demos, pilots, and deploy. MS IT @ RPI.</p>
   </header>
 
   <main>
@@ -30,87 +30,98 @@
       <article class="entry">
         <h3 class="entry-title">Software Engineer</h3>
         <p class="entry-meta">Promptly Technologies · Troy, NY · <time datetime="2026-06">Jun 2026</time> - Present</p>
-        <p class="entry-body">Built py-lic-dsf: a library with all of the capabilities of the lic-dsf excel template used by the IMF and World Bank</p>
+        <ul class="entry-points">
+          <li>Lead engineer on <strong>py-lic-dsf</strong>, a production Python backend for the LIC-DSF debt-sustainability framework used by the IMF and World Bank, built with economists in the loop. Turned a workbook of over a million formula nodes into a library used by sovereign finance analysts, researchers, and investors.</li>
+          <li>Demo the product live to sovereign analysts and buy-side investors, fielding their questions in the room.</li>
+          <li>Technical point of contact for incoming client scoping and prototype work.</li>
+          <li>Own reliability: CI/CD that tests against a full replica of the production architecture, plus ISO 27001-based ISMS ownership.</li>
+        </ul>
         <ul class="tags" aria-label="Skills">
           <li class="tag">Python</li>
+          <li class="tag">CI/CD</li>
+          <li class="tag">Cloud</li>
+          <li class="tag">Customer Demos</li>
+          <li class="tag">Domain Experts</li>
         </ul>
       </article>
 
       <article class="entry">
-        <h3 class="entry-title">Researcher</h3>
-        <p class="entry-meta">Rensselaer Polytechnic Institute, School of Science · Troy, NY · <time datetime="2025-08">Aug 2025</time> - Present</p>
-        <p class="entry-body">Developed ETL pipelines for GTEx co-expression data on AWS and built large-scale graph visualizations using coarsening techniques.</p>
-        <button type="button" class="more-link" id="rpi-research-more-btn" data-expand aria-expanded="false" aria-controls="rpi-research-more">
-          <span class="arrow" aria-hidden="true">&gt;</span> Read more
-        </button>
-        <div class="expandable" id="rpi-research-more" role="region" aria-labelledby="rpi-research-more-btn" aria-hidden="true">
-          <div class="expandable-panel">
-            <div class="expandable-inner">
-              <p>Built ETL pipelines using SQLite and NumPy on AWS EC2 and RDS to process GTEx co-expression data at scale.</p>
-              <p>Created high-performance graph visualizations that use coarsening techniques to surface meaningful structure in a human-readable format.</p>
-              <a class="more-link viz-btn" href="GTEx/network.html">
-                <span class="arrow" aria-hidden="true">&gt;</span> Launch Interactive Visualization
-              </a>
-            </div>
-          </div>
-        </div>
-        <ul class="tags" aria-label="Skills">
-          <li class="tag">Python</li>
-          <li class="tag">NumPy</li>
-          <li class="tag">SQLite</li>
-          <li class="tag">AWS</li>
-          <li class="tag">Graph Viz</li>
+        <h3 class="entry-title">Data Science Intern · Deploy Automation</h3>
+        <p class="entry-meta">Merck &amp; Co. · Cambridge, MA · <time datetime="2024-05/2024-08">May - Aug 2024</time></p>
+        <ul class="entry-points">
+          <li>Built standardized GitHub Actions deploy pipelines that cut model shipping time from 2-3 weeks to 2-3 days across teams.</li>
+          <li>Configured training jobs through the Databricks API and IAM for deployment monitoring.</li>
+          <li>Wrote the Confluence documentation for the CI/CD deploy template, improving developer onboarding and system reliability.</li>
         </ul>
-      </article>
-
-      <article class="entry">
-        <h3 class="entry-title">Event Organizer</h3>
-        <p class="entry-meta">GDG Hudson · Troy, NY · <time datetime="2025-01">Jan 2025</time> - Present</p>
-        <p class="entry-body">Coordinated speakers, resources, and marketing for a multi-track conference serving the Capital District and RPI. Ran workshops and hackathons on data science in Python and cloud deployment on AWS EC2 and GCP Compute Engine.</p>
         <ul class="tags" aria-label="Skills">
-          <li class="tag">Leadership</li>
-          <li class="tag">Python</li>
-          <li class="tag">AWS</li>
-          <li class="tag">GCP</li>
+          <li class="tag">GitHub Actions</li>
+          <li class="tag">CI/CD</li>
+          <li class="tag">Databricks</li>
+          <li class="tag">Developer Onboarding</li>
         </ul>
       </article>
 
       <article class="entry">
         <h3 class="entry-title">Software Developer</h3>
         <p class="entry-meta">ReMo · Remote · <time datetime="2025-05/2025-09">May - Sep 2025</time></p>
-        <p class="entry-body">Rebuilt the marketing website and deployed it on AWS, eliminating HubSpot dependency and cutting cloud spend 80% year-over-year.</p>
+        <p class="entry-body">Owned the rebuild and AWS deployment of the company website with the stakeholders who owned marketing and budget. Removed the HubSpot vendor dependency and cut cloud spend 80% year-over-year.</p>
         <ul class="tags" aria-label="Skills">
           <li class="tag">AWS</li>
-          <li class="tag">Web Dev</li>
+          <li class="tag">Stakeholder Delivery</li>
+          <li class="tag">Cost Reduction</li>
         </ul>
       </article>
 
       <article class="entry">
-        <h3 class="entry-title">Data Science Intern</h3>
-        <p class="entry-meta">Merck &amp; Co. · Cambridge, MA · <time datetime="2024-05/2024-08">May - Aug 2024</time></p>
-        <p class="entry-body">Built standardized GitHub Actions that accelerated model deployment from 2-3 weeks to 2-3 days across data science teams.</p>
-        <button type="button" class="more-link" id="merck-more-btn" data-expand aria-expanded="false" aria-controls="merck-more">
-          <span class="arrow" aria-hidden="true">&gt;</span> Read more
-        </button>
-        <div class="expandable" id="merck-more" role="region" aria-labelledby="merck-more-btn" aria-hidden="true">
-          <div class="expandable-panel">
-            <div class="expandable-inner">
-              <p>Used the Databricks API to configure model training jobs and IAM for deployment monitoring.</p>
-              <p>Authored documentation in Atlassian Confluence for CI/CD orchestration and maintenance within the MLOps template, improving developer onboarding and system reliability.</p>
-            </div>
-          </div>
-        </div>
+        <h3 class="entry-title">Event Organizer</h3>
+        <p class="entry-meta">GDG Hudson · Troy, NY · <time datetime="2025-01">Jan 2025</time> - Present</p>
+        <p class="entry-body">Run a multi-track conference for the Capital District and RPI: briefing speakers, coordinating logistics and marketing, and fielding attendees. Teach hands-on workshops and hackathons on cloud deployment with AWS EC2 and GCP Compute Engine.</p>
         <ul class="tags" aria-label="Skills">
-          <li class="tag">MLOps</li>
-          <li class="tag">GitHub Actions</li>
-          <li class="tag">Databricks</li>
-          <li class="tag">CI/CD</li>
+          <li class="tag">Technical Communication</li>
+          <li class="tag">AWS</li>
+          <li class="tag">GCP</li>
+          <li class="tag">Leadership</li>
         </ul>
       </article>
     </section>
 
-    <section aria-labelledby="graduate-heading">
-      <h2 id="graduate-heading" class="section-label">Graduate Work</h2>
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-label">Projects &amp; Leadership</h2>
+
+      <article class="entry">
+        <h3 class="entry-title">Open Source &amp; Team Projects</h3>
+        <p class="entry-meta">Java · JavaScript · RCOS</p>
+        <p class="entry-body">Led a team of 9 shipping a full-stack ordering and delivery app, and built testing and accessibility work for open-source tools.</p>
+        <button type="button" class="more-link" id="os-more-btn" data-expand aria-expanded="false" aria-controls="os-more">
+          <span class="arrow" aria-hidden="true">&gt;</span> Read more
+        </button>
+        <div class="expandable" id="os-more" role="region" aria-labelledby="os-more-btn" aria-hidden="true">
+          <div class="expandable-panel">
+            <div class="expandable-inner">
+              <p><strong>TMC:</strong> Led a team of 9 to build a full-stack cross-platform application to display a menu, manage orders, and fulfill deliveries for Thunder Mountain Curry.</p>
+              <p><strong>OED:</strong> Built testing infrastructure for an Open Energy Dashboard designed to interface with smart meters via MQTT protocols.</p>
+              <p><strong>LEGUP:</strong> Most of my contributions focused on making the UI accessible for colorblind users - a feature I ended up needing myself 2 years later.</p>
+            </div>
+          </div>
+        </div>
+        <ul class="tags" aria-label="Skills">
+          <li class="tag">Full Stack</li>
+          <li class="tag">Team Lead</li>
+          <li class="tag">Testing</li>
+          <li class="tag">Accessibility</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">President, GDG on Campus @ RPI</h3>
+        <p class="entry-meta">Google Developer Groups · Member -> E-Board -> President</p>
+        <p class="entry-body">Ran speaker events and taught peers to ship and deploy their projects. Won the Open Data Hackathon 2025.</p>
+        <ul class="tags" aria-label="Skills">
+          <li class="tag">Leadership</li>
+          <li class="tag">Teaching</li>
+          <li class="tag">Community</li>
+        </ul>
+      </article>
 
       <article class="entry">
         <h3 class="entry-title">Teaching Assistant</h3>
@@ -121,17 +132,6 @@
           <li class="tag">Web Dev</li>
           <li class="tag">Git</li>
           <li class="tag">Agile</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <h3 class="entry-title">President, GDG on Campus @ RPI</h3>
-        <p class="entry-meta">Google Developer Groups · Member -> E-Board -> President</p>
-        <p class="entry-body">Won the Open Data Hackathon 2025. Organized speaker events and MLOps workshops.</p>
-        <ul class="tags" aria-label="Skills">
-          <li class="tag">MLOps</li>
-          <li class="tag">Leadership</li>
-          <li class="tag">Community</li>
         </ul>
       </article>
 
@@ -152,70 +152,47 @@
           </div>
         </div>
       </article>
+    </section>
+
+    <section aria-labelledby="research-heading">
+      <h2 id="research-heading" class="section-label">Research &amp; Side Projects</h2>
 
       <article class="entry">
-        <h3 class="entry-title">Bioinformatics &amp; Sequence Analysis</h3>
-        <p class="entry-meta">Computational Biology · Deep Learning · Sequence Data</p>
-        <p class="entry-body">Coursework that fundamentally changed how I think about computation and biological data.</p>
-        <button type="button" class="more-link" id="bio-more-btn" data-expand aria-expanded="false" aria-controls="bio-more">
+        <h3 class="entry-title">Researcher</h3>
+        <p class="entry-meta">Rensselaer Polytechnic Institute, School of Science · Troy, NY · <time datetime="2025-08">Aug 2025</time> - Present</p>
+        <p class="entry-body">Built AWS data pipelines and scalable visualizations that let scientists explore gene co-expression data.</p>
+        <button type="button" class="more-link" id="rpi-research-more-btn" data-expand aria-expanded="false" aria-controls="rpi-research-more">
           <span class="arrow" aria-hidden="true">&gt;</span> Read more
         </button>
-        <div class="expandable" id="bio-more" role="region" aria-labelledby="bio-more-btn" aria-hidden="true">
+        <div class="expandable" id="rpi-research-more" role="region" aria-labelledby="rpi-research-more-btn" aria-hidden="true">
           <div class="expandable-panel">
             <div class="expandable-inner">
-              <p>This work gave purpose to every matrix decomposition and graph theory proof I'd ever done. It felt as though I had spent years learning how to do things to numbers and finally learned what the numbers actually mean.</p>
-              <p>The idea that biological sequences are just another kind of structured data subject to probabilistic tools reframed my entire approach to data science.</p>
-              <a class="more-link viz-btn" href="GTEx/network.html">
-                <span class="arrow" aria-hidden="true">&gt;</span> Launch Interactive Visualization
-              </a>
+              <p>Pipelines use SQLite and NumPy on AWS EC2 and RDS to process GTEx data; the visualizations coarsen large networks into a readable view. <a href="GTEx/network.html">Demo</a>.</p>
             </div>
           </div>
         </div>
       </article>
-    </section>
-
-    <section aria-labelledby="undergrad-heading">
-      <h2 id="undergrad-heading" class="section-label">Undergraduate Work</h2>
 
       <article class="entry">
-        <h3 class="entry-title">Spotify Artist Network Dataset</h3>
-        <p class="entry-meta">Data Analytics · Python · NetworkX · NLP</p>
-        <p class="entry-body">Built a social network connecting artists based on Spotify recommendation co-occurrence.</p>
+        <h3 class="entry-title">Spotify Artist Network</h3>
+        <p class="entry-meta">Python · Side project</p>
+        <p class="entry-body">Crawled Spotify recommendations into an artist network and mapped it in an interactive 3D viewer.</p>
         <button type="button" class="more-link" id="spotify-more-btn" data-expand aria-expanded="false" aria-controls="spotify-more">
           <span class="arrow" aria-hidden="true">&gt;</span> Read more
         </button>
         <div class="expandable" id="spotify-more" role="region" aria-labelledby="spotify-more-btn" aria-hidden="true">
           <div class="expandable-panel">
             <div class="expandable-inner">
-              <p>The project started by crawling recommendation paths. I scraped data from artist profile pages to build a behavioral co-occurrence graph.</p>
-              <p>The dataset revealed dense communities and unexpected bridges between genres. I used <strong>node2vec</strong> for embeddings and projected them using <strong>T-SNE</strong> and <strong>UMAP</strong> into 3D space.</p>
-              <a class="more-link viz-btn" href="visualizer.html">
-                <span class="arrow" aria-hidden="true">&gt;</span> Launch Interactive Visualization
-              </a>
-              <a class="more-link viz-btn" href="artist2vec.html">
-                <span class="arrow" aria-hidden="true">&gt;</span> Motivation and Methodology
-              </a>
+              <p>Embedded artists with node2vec and projected them with UMAP. <a href="visualizer.html">Interactive map</a> · <a href="artist2vec.html">write-up</a>.</p>
             </div>
           </div>
         </div>
       </article>
 
       <article class="entry">
-        <h3 class="entry-title">Open Source Contributions</h3>
-        <p class="entry-meta">Java · JavaScript · RCOS</p>
-        <p class="entry-body">UI accessibility for logic engines and building testing infrastructure for energy dashboards.</p>
-        <button type="button" class="more-link" id="os-more-btn" data-expand aria-expanded="false" aria-controls="os-more">
-          <span class="arrow" aria-hidden="true">&gt;</span> Read more
-        </button>
-        <div class="expandable" id="os-more" role="region" aria-labelledby="os-more-btn" aria-hidden="true">
-          <div class="expandable-panel">
-            <div class="expandable-inner">
-              <p><strong>LEGUP:</strong> Most of my contributions focused on making the UI accessible for colorblind users - a feature I ended up needing myself 2 years later.</p>
-              <p><strong>OED:</strong> Built testing infrastructure for an Open Energy Dashboard designed to interface with smart meters via MQTT protocols.</p>
-              <p><strong>TMC:</strong> Led a team of 9 to build a full-stack cross-platform application to display a menu, manage orders, and fulfill deliveries for Thunder Mountain Curry.</p>
-            </div>
-          </div>
-        </div>
+        <h3 class="entry-title">Bioinformatics &amp; Sequence Analysis</h3>
+        <p class="entry-meta">Graduate coursework</p>
+        <p class="entry-body">Probabilistic and deep learning methods for biological sequence data.</p>
       </article>
     </section>
   </main>

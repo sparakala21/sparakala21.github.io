@@ -173,3 +173,11 @@ footer {
 }
 
 .technical-card p + p { margin-top: 6px; }
+
+.entry-points {
+    margin-top: 4px;
+    padding-left: 20px;
+    font-size: 0.95rem;
+}
+
+.entry-points li + li { margin-top: 4px; }
