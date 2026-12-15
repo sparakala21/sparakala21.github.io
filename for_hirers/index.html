@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sravan Parakala - Product Engineer</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Sravan Parakala is a product engineer in Troy, NY who ships end to end: infra, backend, and customer demos. Open to full stack and DevOps roles, including remote work." />
+  <link rel="canonical" href="https://sparakala21.github.io/for_hirers/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sravan Parakala - Product Engineer" />
+  <meta property="og:description" content="Product engineer who ships end to end: infra, backend, and customer demos. Based in Troy, NY. Open to full stack and DevOps roles." />
+  <meta property="og:url" content="https://sparakala21.github.io/for_hirers/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Sravan Parakala - Product Engineer" />
+  <meta name="twitter:description" content="Product engineer who ships end to end: infra, backend, and customer demos. Based in Troy, NY. Open to full stack and DevOps roles." />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>Sravan Parakala</h1>
+    <p class="location">Troy, NY, USA · 1 year of experience</p>
+    <p class="tagline">Interested in full stack and DevOps roles.</p>
+    <p class="tagline">Product engineer who ships end to end: infra, backend, and customer demos.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading" class="section-label">About</h2>
+
+      <article class="entry">
+        <h3 class="entry-title">What are you looking for in your next role?</h3>
+        <div class="prose">
+          <p>I want to work at a seed or Series A company where engineers are involved in product discovery: talking to customers, scoping problems, and deciding what to build, not just taking tickets. I do my best work owning a problem end to end, like when I noticed an undelivered SoW at my current company and built the deployment pipeline that unblocked it. I’m interested in B2B, fintech, or govtech, and I like working across the stack, from backend and data to infrastructure and CI/CD. I’d like to avoid roles where engineering is siloed from customers, or where shipping is slowed by process or fear of deploying.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">A project I’m proud of</h3>
+        <div class="prose">
+          <p>When I joined this project in October, I noticed that our August SoW still hadn’t been delivered. I asked why, and learned the features were all written. Deployments were manual and risky, the database had no migration history, and some features could only be verified by pushing to production, so nobody wanted to merge. I learned how our deployments worked and built a pipeline to remove that risk.</p>
+          <p>Every PR to develop runs CI. After merge, the pipeline spins up a scaled-down clone of production infrastructure and runs a Playwright suite against new and existing features, using a shared credential manager so tests can log in at any permission level. On promotion, the exact image tested in staging is pulled from GitHub Container Registry rather than rebuilt, so what we verified is what ships.</p>
+          <p>The database came first. The team had been applying bespoke update scripts by hand, so I reformatted those as Alembic revisions on top of a baseline from a schema dump. To prove the history was trustworthy, I built a fresh database from the baseline plus every revision, diffed it against production, and confirmed the only differences were vestigial objects we no longer used or planned to use. I then verified that all of our production features worked against the rebuilt database.</p>
+          <p>The hardest part was safe rollback. Rolling back only the database or only the container leaves code and schema incompatible, so I tag every container image with the Alembic revision it expects, and vice versa. If a migration that passed in staging fails in production, the pipeline rolls both back to the most recent compatible pair, the on-call engineer is alerted, and production stays up. A periodic AWS Glacier dump is the final backup if everything else fails.</p>
+          <p>I then trained the other engineers to verify and deploy through the pipeline. Just days after launch, the entire backlog merged, unlocking $10,000 in invoices and prompting $20,000 in new feature requests.</p>
+        </div>
+      </article>
+    </section>
+
+    <section aria-labelledby="work-heading">
+      <h2 id="work-heading" class="section-label">Work</h2>
+
+      <article class="entry">
+        <h3 class="entry-title">Software Engineer</h3>
+        <p class="entry-meta">Promptly Technologies · <time datetime="2026-06">Jun 2026</time> – Present</p>
+        <ul class="entry-points">
+          <li>Built the backend of the core scenario tool for debt sustainability analysis used by government ministries. Architected an ISO-27001–based Information Security Management System.</li>
+          <li>Converted the IMF/World Bank Low Income Countries Debt Sustainability Framework (LIC-DSF) spreadsheet into a Python library, working directly with economists and researchers and iterating on model outputs against their feedback.</li>
+          <li>Demoed the LIC-DSF tool to sovereign analysts and buy-side investors at a climate conference in NYC, fielding technical and methodological questions live.</li>
+          <li>Built a CI/CD pipeline that clones non-confidential user data, spins up a full replica of the application architecture, and tests each change against it before merge. This raised quarterly feature throughput by 50% without sacrificing safety or usability, enabling larger scopes of work and more client business.</li>
+          <li>Led development of a prototype application for an incoming client, serving as the technical point of contact and answering all architecture and feasibility questions during scoping.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">Computer Science 1 / Software Design Teaching Assistant</h3>
+        <p class="entry-meta">Rensselaer Polytechnic Institute School of Science · <time datetime="2022-08/2026-05">Aug 2022 – May 2026</time></p>
+        <p class="entry-body">Instructed 700+ students in Python fundamentals, programming paradigms, and problem solving through weekly office hours.</p>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">Software Development Intern</h3>
+        <p class="entry-meta">ReMo · <time datetime="2025-05/2025-09">May 2025 – Sep 2025</time></p>
+        <p class="entry-body">Rebuilt the marketing website and deployed it on AWS to eliminate a HubSpot dependency, resulting in an 80% reduction in year-over-year SaaS costs.</p>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">Data Science Intern</h3>
+        <p class="entry-meta">Merck &amp; Company · <time datetime="2024-05/2024-08">May 2024 – Aug 2024</time></p>
+        <p class="entry-body">Built GitHub Actions to deploy models to Databricks and SageMaker, reducing deployment time from weeks to hours.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="education-heading">
+      <h2 id="education-heading" class="section-label">Education</h2>
+
+      <article class="entry">
+        <h3 class="entry-title">Master’s, Information Technology and Web Science</h3>
+        <p class="entry-meta">Rensselaer Polytechnic Institute · <time datetime="2026-05">May 2026</time></p>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">Bachelor of Science, Computer Science</h3>
+        <p class="entry-meta">Rensselaer Polytechnic Institute · <time datetime="2025-05">May 2025</time></p>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">President of GDG@RPI</h3>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="section-label">Skills</h2>
+      <ul class="tags" aria-label="Skills">
+        <li class="tag">TypeScript (advanced)</li>
+        <li class="tag">Docker (advanced)</li>
+        <li class="tag">Python (advanced)</li>
+        <li class="tag">Next.js (intermediate)</li>
+        <li class="tag">React (intermediate)</li>
+        <li class="tag">Ansible (intermediate)</li>
+        <li class="tag">SQL (intermediate)</li>
+        <li class="tag">Terraform (intermediate)</li>
+        <li class="tag">Bash/Shell (intermediate)</li>
+        <li class="tag">Amazon Web Services (AWS) (intermediate)</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="preferences-heading">
+      <h2 id="preferences-heading" class="section-label">Preferences</h2>
+      <div class="prose">
+        <p>Open to remote work. Willing to relocate to New York City, Boston, MA, New York, NY, Philadelphia, PA, San Francisco, CA, Denver, CO, Los Angeles, CA, Seattle, WA, and Washington, DC.</p>
+        <p>Authorized to work in the US.</p>
+        <p>Ok with any company size. Would prefer 1–10 people.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 Sravan Parakala</p>
+    <div class="footer-links">
+      <a href="https://github.com/sparakala21" rel="me noopener noreferrer">GitHub</a>
+      <a href="https://linkedin.com/in/sravan-parakala" rel="me noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
