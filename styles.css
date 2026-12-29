@@ -181,3 +181,37 @@ footer {
 }
 
 .entry-points li + li { margin-top: 4px; }
+
+
+.entry-body a { color: #00e; }
+
+/* Notes page */
+.note + .note {
+    margin-top: 32px;
+    padding-top: 32px;
+    border-top: 1px solid #ccc;
+}
+
+.note h2 { margin-top: 0; margin-bottom: 2px; font-size: 1.15rem; }
+.note h2 a { color: inherit; text-decoration: none; }
+.note h2 a:hover { text-decoration: underline; }
+
+/* Homepage intro */
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.portrait {
+    flex-shrink: 0;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 66%;
+}
+
+@media (max-width: 480px) {
+    .intro { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
